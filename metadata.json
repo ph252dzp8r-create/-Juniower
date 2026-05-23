@@ -1,0 +1,8 @@
+{
+  "name": "Baby Tracker & Monitor",
+  "description": "Log baby feedings, diapers, and sleep, configure parents real-time alerts, and get AI reasoning on pediatric health trends.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
